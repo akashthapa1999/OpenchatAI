@@ -1,0 +1,160 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>OpenWebAI — CodeBot (Django UI)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; max-width: 980px; margin: 20px auto; padding: 10px; }
+    h1 { margin-bottom: .25rem; }
+    .row { display:flex; gap:12px; align-items:center; }
+    input[type="text"], textarea { width:100%; padding: .5rem; border-radius:6px; border:1px solid #ddd; font-size:1rem;}
+    button { padding: .5rem 1rem; border-radius:6px; border: none; background:#2563eb; color:white; cursor:pointer; }
+    button.secondary { background:#6b7280; }
+    .card { border:1px solid #eee; padding: 1rem; border-radius:8px; margin-top:1rem; background:#fafafa; }
+    pre { background:#0f172a; color:#f8fafc; padding: .75rem; border-radius:6px; overflow:auto; max-height:300px; }
+    .small { font-size: .9rem; color:#444; }
+    .muted { color:#666; font-size:.9rem; }
+    .success { color:#10b981; }
+    .error { color:#ef4444; }
+    .snippet { background:#111827; color:#e6eefc; padding: .5rem; border-radius:6px; font-family: monospace; white-space: pre-wrap; max-height:220px; overflow:auto; }
+  </style>
+</head>
+<body>
+  <h1>OpenWebAI — CodeBot</h1>
+  <p class="muted">Simple Django UI to load a project and ask CodeBot to fix bugs.</p>
+
+  <div class="card">
+    <h2>Load Project</h2>
+    <form id="loadForm">
+      <div class="row">
+        <input id="projectPath" type="text" placeholder="/absolute/path/to/project" />
+        <button id="loadBtn" type="submit">Load</button>
+      </div>
+      <div id="loadMsg" class="small"></div>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>Loaded Projects</h2>
+    <div id="projectsList" class="small">Loading...</div>
+  </div>
+
+  <div class="card">
+    <h2>Describe Bug / Fix</h2>
+    <form id="fixForm">
+      <textarea id="bugDesc" rows="4" placeholder="Describe the bug you want fixed (e.g. 'fix syntax error in utils.verify_code')"></textarea>
+      <div style="margin-top:.5rem" class="row">
+        <label class="small"><input id="autoApply" type="checkbox" checked /> Auto apply changes</label>
+        <label class="small" style="margin-left:10px;"><input id="autoTrim" type="checkbox" checked /> Auto-trim large files</label>
+        <div style="margin-left:auto;">
+          <button id="fixBtn" type="submit">Fix Bug</button>
+        </div>
+      </div>
+    </form>
+    <div id="fixMsg" class="small"></div>
+  </div>
+
+  <div class="card">
+    <h2>Results</h2>
+    <div id="resultsArea" class="small">No results yet.</div>
+  </div>
+
+<script>
+async function fetchProjects() {
+  const el = document.getElementById('projectsList');
+  el.textContent = 'Loading...';
+  try {
+    const res = await fetch('/api/projects/');
+    const j = await res.json();
+    if (j.projects && j.projects.length) {
+      el.innerHTML = j.projects.map(p => `<div><strong>${p.project}</strong> — ${p.file_count} files</div>`).join('');
+    } else {
+      el.textContent = 'No projects loaded yet.';
+    }
+  } catch (e) {
+    el.textContent = 'Failed to load projects.';
+  }
+}
+
+document.getElementById('loadForm').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const path = document.getElementById('projectPath').value.trim();
+  const msg = document.getElementById('loadMsg');
+  if (!path) { msg.textContent = 'Enter a project path.'; return; }
+  msg.textContent = 'Loading...';
+  try {
+    const res = await fetch('/api/load_project/', {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ project_path: path })
+    });
+    const j = await res.json();
+    if (res.ok) {
+      msg.innerHTML = '<span class="success">Loaded: ' + (j.result.project || 'ok') + '</span>';
+      fetchProjects();
+    } else {
+      msg.innerHTML = '<span class="error">' + (j.error || JSON.stringify(j)) + '</span>';
+    }
+  } catch (e) {
+    msg.innerHTML = '<span class="error">Error: ' + String(e) + '</span>';
+  }
+});
+
+document.getElementById('fixForm').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const desc = document.getElementById('bugDesc').value.trim();
+  const autoApply = document.getElementById('autoApply').checked;
+  const autoTrim = document.getElementById('autoTrim').checked;
+  const area = document.getElementById('resultsArea');
+  const msg = document.getElementById('fixMsg');
+  if (!desc) { msg.textContent = 'Describe the bug.'; return; }
+  msg.textContent = 'Running... (this may take several seconds)';
+  area.textContent = '';
+  try {
+    const res = await fetch('/api/fix_bug/', {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ bug_description: desc, auto_apply: autoApply, auto_trim: autoTrim })
+    });
+    const j = await res.json();
+    if (!res.ok) {
+      msg.innerHTML = '<span class="error">' + (j.error || JSON.stringify(j)) + '</span>';
+      return;
+    }
+    msg.textContent = 'Done.';
+    const out = j.result || j;
+    if (out && out.results) {
+      area.innerHTML = out.results.map(r => {
+        const diff = (r.diff || []).slice(0, 500).map(line => {
+          let cls = '';
+          if (line.startsWith('+')) cls = 'success';
+          if (line.startsWith('-')) cls = 'error';
+          return `<div class="${cls}">${escapeHtml(line)}</div>`;
+        }).join('');
+        const snippetHtml = r.sent_snippet ? `<div style="margin-top:.5rem"><strong>Snippet sent to model:</strong><div class="snippet">${escapeHtml(r.sent_snippet)}</div></div>` : '';
+        return `<div style="margin-bottom:1.5rem">
+                  <div><strong>File:</strong> ${escapeHtml(r.file || 'unknown')} — applied: ${r.applied ? 'yes' : 'no'}</div>
+                  <div><strong>Verification:</strong> ${r.verification_passed ? 'passed' : (r.verification_error || 'failed')}</div>
+                  ${snippetHtml}
+                  <div style="margin-top:.5rem"><pre>${diff || '(no diff)'}</pre></div>
+                </div>`;
+      }).join('');
+    } else {
+      area.textContent = JSON.stringify(out, null, 2);
+    }
+    fetchProjects();
+  } catch (e) {
+    msg.innerHTML = '<span class="error">Error: ' + String(e) + '</span>';
+  }
+});
+
+function escapeHtml(s) {
+  if (!s) return '';
+  return s.replace(/[&<>"']/g, function(m){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]); });
+}
+
+window.addEventListener('DOMContentLoaded', fetchProjects);
+</script>
+</body>
+</html>

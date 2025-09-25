@@ -1,0 +1,646 @@
+{
+  "Downloads": {
+    "xbitbls.sppldslsacctblgprddly (1).sql": {
+      "functions": []
+    },
+    "function-Visualize Data.json": {
+      "functions": []
+    },
+    "config": {
+      "functions": []
+    },
+    "credentials (1)": {
+      "functions": []
+    },
+    "tunnel_access.pem": {
+      "functions": []
+    },
+    "updated_prompt.py": {
+      "functions": []
+    },
+    "epfo.pdf": {
+      "functions": []
+    },
+    "sql_permitted_tables.json": {
+      "functions": []
+    },
+    "server.py": {
+      "functions": []
+    },
+    "xbitbls.sppldslsacctblgprddly.sql": {
+      "functions": []
+    },
+    "server (1).py": {
+      "functions": []
+    },
+    "tunnel_access (1).pem": {
+      "functions": []
+    },
+    "updated_server.py": {
+      "functions": []
+    },
+    "data_interview": {
+      "functions": []
+    },
+    "updated_tools.py": {
+      "functions": []
+    },
+    "updated_helper.py": {
+      "functions": []
+    },
+    "Data_interview2": {
+      "functions": []
+    },
+    "prompt.py": {
+      "functions": []
+    },
+    "credentials": {
+      "functions": []
+    },
+    "prompt (1).py": {
+      "functions": []
+    },
+    "updated_settings.py": {
+      "functions": []
+    },
+    "circuits.csv": {
+      "functions": []
+    },
+    "akash.t_accessKeys.csv": {
+      "functions": []
+    },
+    "models-export-1756320520368.json": {
+      "functions": []
+    },
+    "updated_resources.py": {
+      "functions": []
+    },
+    "App.tsx": {
+      "functions": []
+    },
+    "updated_main.py": {
+      "functions": []
+    },
+    "paystub/table-3.csv": {
+      "functions": []
+    },
+    "paystub/rawText.txt": {
+      "functions": []
+    },
+    "paystub/table-1.csv": {
+      "functions": []
+    },
+    "paystub/keyValues.csv": {
+      "functions": []
+    },
+    "paystub/table-4.csv": {
+      "functions": []
+    },
+    "paystub/layout.csv": {
+      "functions": []
+    },
+    "paystub/table-7.csv": {
+      "functions": []
+    },
+    "paystub/table-2.csv": {
+      "functions": []
+    },
+    "paystub/table-6.csv": {
+      "functions": []
+    },
+    "paystub/table-5.csv": {
+      "functions": []
+    },
+    "paystub/signatures.csv": {
+      "functions": []
+    },
+    "paystub/table-8.csv": {
+      "functions": []
+    },
+    "paystub/queryAnswers.csv": {
+      "functions": []
+    },
+    "code/test.html": {
+      "functions": []
+    },
+    "code/news.csv": {
+      "functions": []
+    },
+    "codebot/code_analyzer.py": {
+      "functions": []
+    },
+    "codebot/frontend_utils.py": {
+      "functions": []
+    },
+    "codebot/README.md": {
+      "functions": []
+    },
+    "codebot/bot_core.py": {
+      "functions": []
+    },
+    "codebot/requirements.txt": {
+      "functions": []
+    },
+    "codebot/.gitignore": {
+      "functions": []
+    },
+    "codebot/main.py": {
+      "functions": []
+    },
+    "codebot/utils.py": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/manifest.mf": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-16/includes/configuration.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-16/includes/common_functions.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-16/trans/3.constructor_standings.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-16/trans/1.race_results.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-16/trans/2.driver_standings.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/includes/configuration.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/includes/common_functions.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/trans/0.create_presentation_database.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/trans/3.constructor_standings.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/trans/4.calculated_race_results.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/trans/1.race_results.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/trans/2.driver_standings.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/ingestion/1.ingest_circuits_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/ingestion/8.ingest_qualifying_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/ingestion/0.ingest_all_files.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/ingestion/4.ingest_drivers_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/ingestion/7.ingest_lap_times_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/ingestion/3.ingest_constructors_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/ingestion/6.ingest_pit_stops_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/ingestion/5.ingest_results_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/ingestion/9.create_processed_database.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-21/ingestion/2.ingest_races_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/includes/configuration.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/includes/common_functions.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/ingestion/1.ingest_circuits_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/ingestion/8.ingest_qualifying_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/ingestion/0.ingest_all_files.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/ingestion/4.ingest_drivers_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/ingestion/7.ingest_lap_times_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/ingestion/3.ingest_constructors_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/ingestion/6.ingest_pit_stops_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/ingestion/5.ingest_results_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-14/ingestion/2.ingest_races_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/analysis/3.viz_dominant_drivers.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/analysis/1.find_dominant_drivers.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/analysis/2.find_dominant_teams.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/analysis/4.viz_dominant_teams.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/includes/configuration.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/includes/common_functions.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/trans/0.create_presentation_database.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/trans/3.constructor_standings.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/trans/1.race_results.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/trans/4.calculated_race_results.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/trans/2.driver_standings.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/demo/9.sql_joins_demo.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/demo/3.aggregation_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/demo/4.sql_temp_view_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/demo/10.delta_lake_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/demo/2.join_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/demo/5.sql_temp_view_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/demo/8.sql_functions_demo.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/demo/6.sql_objects_demo.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/demo/7.sql_basics_demo.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/demo/1.filter_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/utils/1.prepare_for_incremental_load.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/ingestion/1.ingest_circuits_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/ingestion/8.ingest_qualifying_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/ingestion/0.ingest_all_files.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/ingestion/4.ingest_drivers_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/ingestion/7.ingest_lap_times_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/ingestion/3.ingest_constructors_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/ingestion/6.ingest_pit_stops_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/ingestion/5.ingest_results_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/ingestion/9.create_processed_database.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/ingestion/2.ingest_races_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/raw/1.create_raw_tables.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/End of Course/set-up/mount_adls_storage.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-06/set-up/1.access_adls_using_access_keys.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-06/set-up/3.access_adls_using_service_principal.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-06/set-up/4.access_adls_using_cluster_scoped_credentials.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-06/set-up/5.explore_dbutils_secrets_utility.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-06/set-up/2.access_adls_using_sas_token.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/analysis/3.viz_dominant_drivers.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/analysis/1.find_dominant_drivers.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/analysis/2.find_dominant_teams.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/analysis/4.viz_dominant_teams.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/includes/configuration.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/includes/common_functions.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/trans/0.create_presentation_database.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/trans/3.constructor_standings.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/trans/1.race_results.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/trans/4.calculated_race_results.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/trans/2.driver_standings.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/demo/9.sql_joins_demo.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/demo/3.aggregation_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/demo/4.sql_temp_view_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/demo/10.delta_lake_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/demo/2.join_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/demo/5.sql_temp_view_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/demo/8.sql_functions_demo.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/demo/6.sql_objects_demo.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/demo/7.sql_basics_demo.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/demo/1.filter_demo.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/utils/1.prepare_for_incremental_load.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/ingestion/1.ingest_circuits_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/ingestion/8.ingest_qualifying_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/ingestion/0.ingest_all_files.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/ingestion/4.ingest_drivers_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/ingestion/7.ingest_lap_times_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/ingestion/3.ingest_constructors_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/ingestion/6.ingest_pit_stops_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/ingestion/5.ingest_results_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/ingestion/9.create_processed_database.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/ingestion/2.ingest_races_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/raw/1.create_raw_tables.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-22/set-up/mount_adls_storage.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-11-12-13/ingestion/1.ingest_circuits_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-11-12-13/ingestion/8.ingest_qualifying_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-11-12-13/ingestion/4.ingest_drivers_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-11-12-13/ingestion/7.ingest_lap_times_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-11-12-13/ingestion/3.ingest_constructors_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-11-12-13/ingestion/6.ingest_pit_stops_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-11-12-13/ingestion/5.ingest_results_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-11-12-13/ingestion/2.ingest_races_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/analysis/3.viz_dominant_drivers.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/analysis/1.find_dominant_drivers.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/analysis/2.find_dominant_teams.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/analysis/4.viz_dominant_teams.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/includes/configuration.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/includes/common_functions.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/utils/1.prepare_for_incremental_load.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/ingestion/1.ingest_circuits_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/ingestion/8.ingest_qualifying_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/ingestion/0.ingest_all_files.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/ingestion/4.ingest_drivers_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/ingestion/7.ingest_lap_times_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/ingestion/3.ingest_constructors_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/ingestion/6.ingest_pit_stops_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/ingestion/5.ingest_results_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/ingestion/9.create_processed_database.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/ingestion/2.ingest_races_file.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-18-19-20/raw/1.create_raw_tables.sql": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-07-08/set-up/6.explore_dbfs_root.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-07-08/set-up/1.access_adls_using_access_keys.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-07-08/set-up/3.access_adls_using_service_principal.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-07-08/set-up/4.access_adls_using_cluster_scoped_credentials.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-07-08/set-up/7.mount_adls_using_service_principal.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-07-08/set-up/8.mount_adls_containers_for_project.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-07-08/set-up/5.explore_dbutils_secrets_utility.python": {
+      "functions": []
+    },
+    "Formula1-Project-Solutions/Formula1-Project-Solutions/Section-07-08/set-up/2.access_adls_using_sas_token.python": {
+      "functions": []
+    },
+    "sample_project-master/BOT_REQUIREMENTS.md": {
+      "functions": []
+    },
+    "sample_project-master/README.md": {
+      "functions": []
+    },
+    "sample_project-master/frontend/tsconfig.json": {
+      "functions": []
+    },
+    "sample_project-master/frontend/.gitignore": {
+      "functions": []
+    },
+    "sample_project-master/frontend/package.json": {
+      "functions": []
+    },
+    "sample_project-master/frontend/public/index.html": {
+      "functions": []
+    },
+    "sample_project-master/frontend/src/App.tsx": {
+      "functions": []
+    },
+    "sample_project-master/frontend/src/index.tsx": {
+      "functions": []
+    },
+    "sample_project-master/frontend/src/components/TodoForm.tsx": {
+      "functions": []
+    },
+    "sample_project-master/frontend/src/components/TodoItem.tsx": {
+      "functions": []
+    },
+    "sample_project-master/frontend/src/components/TodoList.tsx": {
+      "functions": []
+    },
+    "sample_project-master/frontend/src/services/api.ts": {
+      "functions": []
+    },
+    "sample_project-master/backend/requirements.txt": {
+      "functions": []
+    },
+    "sample_project-master/backend/.gitignore": {
+      "functions": []
+    },
+    "sample_project-master/backend/manage.py": {
+      "functions": []
+    },
+    "sample_project-master/backend/todo_project/urls.py": {
+      "functions": []
+    },
+    "sample_project-master/backend/todo_project/settings.py": {
+      "functions": []
+    },
+    "sample_project-master/backend/todo_project/wsgi.py": {
+      "functions": []
+    },
+    "sample_project-master/backend/todos/urls.py": {
+      "functions": []
+    },
+    "sample_project-master/backend/todos/models.py": {
+      "functions": []
+    },
+    "sample_project-master/backend/todos/views.py": {
+      "functions": []
+    },
+    "sample_project-master/backend/todos/serializers.py": {
+      "functions": []
+    },
+    "sample_project-master/backend/todos/admin.py": {
+      "functions": []
+    }
+  }
+}
